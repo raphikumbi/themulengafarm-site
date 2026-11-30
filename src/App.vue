@@ -7,7 +7,6 @@ import RaiseNowButton from "./components/buttons/RaiseNowButton.vue";
 import ProjectItemCard from "./components/ProjectItemCard.vue";
 import TeamMemberCard from "./components/TeamMemberCard.vue";
 import KeyStatementsCard from "./components/KeyStatementsCard.vue";
-import DonateButton from "./components/buttons/DonateButton.vue";
 
 // GSAP smooth scrolling
 import { onMounted } from 'vue'
@@ -35,18 +34,8 @@ onMounted(() => {
             Desktop | Tablet | Phone
 main-title:   7xl   |   7xl  |  4xl
 padding:       15   |    15  |   5
-
 -->
 
-
-<!-- TODO
-
-Connect with Us
-Zeitstrahl
-More Pictures
-Finished Projects
-
--->
 
 <template>
   <div id="smooth-wrapper">
@@ -62,9 +51,7 @@ Finished Projects
 
       <div class="min-h-screen bg-zinc-50 text-text-strong font-jakarta">
 
-        <!--
-          Website Hero
-        -->
+        <!-- Website Hero -->
         <section id="hero">
           <img
               src="/hero-1500.webp"
@@ -76,14 +63,11 @@ Finished Projects
               sizes="100vw"
               alt="The Mulenga Farm"
               loading="lazy"
-              class="w-full max-h-[26vh] object-cover"
+              class="w-full max-h-[35vh] object-cover"
           >
         </section>
 
-
-        <!--
-          Our Mission section
-        -->
+        <!-- Our Mission section -->
         <section id="our-mission" class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-15 pb-0">
           <div class="grid grid-cols-1 lg:grid-cols-3 items-start">
 
@@ -124,10 +108,8 @@ Finished Projects
           </div>
         </section>
 
-        <!--
-          Key Statements
-        -->
-        <section class="max-w-content mx-auto pl-10 pr-10 pt-15 pb-5 md:pl-25 md:pr-25 md:pb-10">
+        <!-- Key Statements -->
+        <section class="max-w-content mx-auto pl-10 pr-10 pt-15 pb-5 md:pl-25 md:pr-25 md:pb-5">
           <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
             <KeyStatementsCard
                 number="1"
@@ -155,22 +137,77 @@ Finished Projects
           </div>
         </section>
 
-        <!--
-          Photos
-        --> 
+        <!-- Our Vision Video -->
+        <section class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-15 pb-5">
+          <YoutubePlayer
+              thumbnail="/2026/video-2026.webp"
+              title="Our vision"
+              id="Qw5jPGlF6hE"
+              duration="2:00"
+              width="100%"
+              height="400px"
+          />
+        </section>
+
+        <!-- We are expanding -->
+        <section class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-15 pb-5">
+
+          <h1 class="text-4xl md:text-7xl font-semibold tracking-wide text-text-strong text-center md:text-left">
+            We are expanding
+          </h1>
+
+          <p class="text-base text-text-midd leading-8 text-justify md:text-left pt-5">
+            Our trees are growing big and need to be planted. Thanks to your help and contributions, we were able to purchase farmland close to our Community Training Centre.
+            To start our plantations in 2027, we need to:
+          </p>
+
+          <ul class="list-disc list-inside text-base text-text-midd leading-6 pl-4 pt-4">
+            <li>Clear the land (CHF 5,000)</li>
+            <li>Fence the land for security (CHF 1,000)</li>
+            <li>Install a borehole for irrigation (CHF 5,000)</li>
+          </ul>
+
+          <p class="text-base text-text-midd font-bold leading-8 pt-6">
+            Together with your help in 2026, we were able to:
+          </p>
+
+          <ul class="list-disc list-inside text-base text-text-midd leading-6 pl-4 pt-2">
+            <li>Strengthen our partnerships with local schools and churches, providing training materials</li>
+            <li>Donate part of our harvest to people in need</li>
+            <li>Improve and secure our water supply</li>
+            <li>Expand our tree nursery</li>
+            <li>
+              Expand our collaboration with local secondary schools and churches by
+              providing training and the necessary educational materials</li>
+            <li>Donate a portion of our harvest</li>
+            <li>Continue developing our legal structures in Zambia, including obtaining
+              NGO status to enable us to operate as a farm and purchase land</li>
+          </ul>
+
+          <p class="text-base font-bold text-text-midd leading-8 pt-6">
+            Join us in our efforts to build a more generous and sustainable future through the MulengaFarm in Ndola, Zambia!
+          </p>
+        </section>
+
+        <!-- Photos -->
         <section class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-10 pb-5">
+
+          <h1 class="text-4xl md:text-7xl font-semibold tracking-wide text-text-strong text-center md:text-left pt-5 pb-10">
+            Some impressions
+          </h1>
+
           <div class="grid grid-col-1 md:grid-cols-2 gap-4 lg:gap-7">
-            <img
-              src="/2026/guy_learning.webp"
-              alt="Jameson Teaching"
-              loading="lazy"
-              class="w-full h-80 lg:h-160 min-w-0 min-h-0 object-cover saturate-[1.1]"
-            >
             <img
               src="/2026/jameson_teaching_2_1500.webp"
               alt="Jameson Teaching"
               loading="lazy"
               class="w-full h-80 lg:h-160 min-w-0 min-h-0 object-cover saturate-[1.1]"
+            >
+            <img
+                src="/2026/guy_learning.webp"
+                alt="Jameson Teaching"
+                loading="lazy"
+                class="w-full h-80 lg:h-160 min-w-0 min-h-0 object-cover saturate-[1.1]"
             >
           </div>
 
@@ -188,9 +225,7 @@ Finished Projects
           >
         </section>
 
-        <!--
-          Timeline
-        -->
+        <!-- Timeline -->
         <section class="max-w-content mx-auto pl-5 pr-5 pt-10 md:pt-15 pb-5 md:pl-15 md:pr-15">
           <h2 class="text-4xl md:text-7xl font-semibold text-center md:text-left pb-10">Project Timeline</h2>
 
@@ -358,65 +393,16 @@ Finished Projects
           </div>
         </section>
 
-        <!--
-          Latest Update Section
-        -->
-        <section id="latest-update" class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-3 md:pt-10">
-          <YoutubePlayer
-              thumbnail="/video/banner-2025-christmas.webp"
-              title="Latest Update"
-              id="75ftg_fsrLQ"
-              duration="3:00"
-              width="100%"
-              height="400px"
-          />
-
-          <h2 class="text-lg md:text-2xl text-center md:text-left font-semibold text-text-strong pt-5 md:pt-10 pb-5">
-            Infrastructure Development and Agricultural Expansion Progress
-          </h2>
-
-          <ul class="list-disc pl-5 text-text-soft text-sm md:text-base">
-            <li>Expansion of water system, including setup for irrigation</li>
-            <li>Sanitation system connected</li>
-            <li>Ongoing planting of fruit trees (citrus, avocados, bananas)</li>
-            <li>Preparation for expansion to larger farmland</li>
-            <li>Legal procedures for NGO structures in Zambia</li>
-          </ul>
-        </section>
-
-        <div class="max-w-content mx-auto px-5 pt-12 md:max-w-none md:px-0 md:pt-10">
-          <picture>
-            <source
-                media="(max-width: 640px)"
-                srcset="/farm-peoples-800.webp"
-            />
-
-            <source
-                media="(max-width: 1024px)"
-                srcset="/farm-peoples-1500.webp"
-            />
-
-            <img
-                src="/farm-peoples-2500.webp"
-                alt="Farm and Peoples"
-                loading="lazy"
-                class="w-full max-h-300 object-cover"
-            />
-          </picture>
-        </div>
-
-        <!--
-          Current Projects and Founding
-        -->
+        <!-- Current Projects and Founding -->
         <section id="current-projects" class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15">
           <h2 class="text-4xl md:text-7xl font-semibold text-center md:text-left pt-5 pb-10 md:pt-15">Current Projects</h2>
 
           <div class="grid grid-cols-1 gap-5 lg:grid-cols-2">
             <ProjectItemCard
-                title="Farmland Purchase"
-                description="Purchase 5–10 ha of farmland."
-                :current="5000"
-                :goal="100000"
+                title="Farmland Preparations"
+                description="Irrigation, fencing and buildings."
+                :current="0"
+                :goal="10000"
             />
 
             <ProjectItemCard
@@ -471,9 +457,7 @@ Finished Projects
           </div>
         </section>
 
-        <!--
-          Support section
-        -->
+        <!-- Support section -->
         <section id="support" class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-10 md:pt-15 scroll-mt-15">
           <h2 class="text-4xl md:text-7xl font-semibold text-center md:text-left pt-0 pb-10">Support Us</h2>
 
@@ -563,9 +547,7 @@ Finished Projects
           </div>
         </section>
 
-        <!--
-          Meet the Team
-        -->
+        <!-- Meet the Team -->
         <section id="team" class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-10 md:pt-15">
           <h2 class="text-4xl md:text-7xl font-semibold text-center md:text-left pt-0 pb-10">Meet the Team</h2>
 
@@ -623,6 +605,75 @@ Finished Projects
             </div>
           </div>
         </section>
+
+
+
+        <!-- Blog -->
+        <div class="max-w-content mx-auto px-5 md:max-w-none md:px-0 md:pt-10">
+          <picture>
+            <img
+                src="/blog/blog-start.webp"
+                alt="Lionel and Jameson"
+                loading="lazy"
+                class="w-full max-h-200 object-cover"
+            />
+          </picture>
+        </div>
+
+
+        <h2 class="text-4xl md:text-7xl font-semibold text-center pb-5 md:pb-5 pt-7 md:pt-25">
+          Stories & Updates
+        </h2>
+
+
+        <!-- Update 2025 -->
+        <section id="latest-update" class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 md:pt-5">
+
+        </section>
+
+        <section id="latest-update" class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-3 md:pt-10">
+          <YoutubePlayer
+              thumbnail="/video/banner-2025-christmas.webp"
+              title="Update 2025"
+              id="75ftg_fsrLQ"
+              duration="3:00"
+              width="100%"
+              height="400px"
+          />
+
+          <h2 class="text-lg md:text-2xl text-center md:text-left font-semibold text-text-strong pt-5 md:pt-10 pb-5">
+            Infrastructure Development and Agricultural Expansion Progress
+          </h2>
+
+          <ul class="list-disc pl-5 text-text-soft text-sm md:text-base">
+            <li>Expansion of water system, including setup for irrigation</li>
+            <li>Sanitation system connected</li>
+            <li>Ongoing planting of fruit trees (citrus, avocados, bananas)</li>
+            <li>Preparation for expansion to larger farmland</li>
+            <li>Legal procedures for NGO structures in Zambia</li>
+          </ul>
+        </section>
+
+        <div class="max-w-content mx-auto px-5 pt-12 md:max-w-none md:px-0 md:pt-10">
+          <picture>
+            <source
+                media="(max-width: 640px)"
+                srcset="/farm-peoples-800.webp"
+            />
+
+            <source
+                media="(max-width: 1024px)"
+                srcset="/farm-peoples-1500.webp"
+            />
+
+            <img
+                src="/farm-peoples-2500.webp"
+                alt="Farm and Peoples"
+                loading="lazy"
+                class="w-full max-h-300 object-cover"
+            />
+          </picture>
+        </div>
 
         <br>
 

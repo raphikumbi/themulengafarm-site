@@ -59,34 +59,35 @@ const isPlaying = ref(false)
       </div>
     </button>
 
-    <div
-        v-if="isPlaying"
-        class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4"
-        @click.self="isPlaying = false"
-    >
-      <div class="relative w-full max-w-5xl">
+    <Teleport to="body">
+      <div
+          v-if="isPlaying"
+          class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4"
+          @click.self="isPlaying = false"
+      >
+        <div class="relative w-full max-w-5xl">
 
-        <button
-            @click="isPlaying = false"
-            class="absolute -top-12 right-0 text-white text-4xl font-light hover:text-zinc-200 cursor-pointer"
-        >
-          ×
-        </button>
+          <button
+              @click="isPlaying = false"
+              class="absolute -top-12 right-0 text-white text-4xl font-light hover:text-zinc-200 cursor-pointer"
+          >
+            ×
+          </button>
 
-        <div
-            class="relative aspect-video"
-        >
-          <iframe
-              class="absolute inset-0 w-full h-full"
-              :src="`https://www.youtube.com/embed/${id}?autoplay=1`"
-              title="YouTube video player"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-              allowfullscreen
-          />
+          <div
+              class="relative aspect-video"
+          >
+            <iframe
+                class="absolute inset-0 w-full h-full"
+                :src="`https://www.youtube.com/embed/${id}?autoplay=1`"
+                title="YouTube video player"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowfullscreen
+            />
+          </div>
+
         </div>
-
       </div>
-    </div>
-
+    </Teleport>
   </div>
 </template>
