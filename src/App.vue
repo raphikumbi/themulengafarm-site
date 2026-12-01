@@ -162,9 +162,9 @@ padding:       15   |    15  |   5
           </p>
 
           <ul class="list-disc list-inside text-base text-text-midd leading-6 pl-4 pt-4">
-            <li>Clear the land (CHF 5,000)</li>
-            <li>Fence the land for security (CHF 1,000)</li>
-            <li>Install a borehole for irrigation (CHF 5,000)</li>
+            <li>Clear the land (CHF 900)</li>
+            <li>Fence the land for security (CHF 1 600)</li>
+            <li>Install a borehole for irrigation (CHF 1 000)</li>
           </ul>
 
           <p class="text-base text-text-midd font-bold leading-8 pt-6">
@@ -179,7 +179,6 @@ padding:       15   |    15  |   5
             <li>
               Expand our collaboration with local secondary schools and churches by
               providing training and the necessary educational materials</li>
-            <li>Donate a portion of our harvest</li>
             <li>Continue developing our legal structures in Zambia, including obtaining
               NGO status to enable us to operate as a farm and purchase land</li>
           </ul>
