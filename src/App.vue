@@ -79,6 +79,7 @@ padding:       15   |    15  |   5
               height="400px"
               yShift="center 40%"
           />
+
         </section>
 
         <!-- Fundraising 2027 -->

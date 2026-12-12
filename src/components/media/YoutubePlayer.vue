@@ -43,8 +43,7 @@ const isPlaying = ref(false)
 
       <div class="relative z-10 h-full flex items-end justify-between">
 
-        <div class="flex flex-col gap-5">
-
+        <div class="flex flex-col gap-5 min-w-0">
           <h3 class="pb-2 md:text-8xl text-5xl font-bold text-white">
             {{ title }}
           </h3>
@@ -55,7 +54,6 @@ const isPlaying = ref(false)
               <IconPlay />
             </div>
           </div>
-
         </div>
 
         <div class="px-3 py-2 bg-neutral-800 text-xs font-mono text-neutral-200">
