@@ -16,6 +16,11 @@ defineProps({
   height: {
     type: String,
     default: '16rem'
+  },
+
+  yShift: {
+    type: String,
+    default: 'center'
   }
 })
 
@@ -28,6 +33,7 @@ const isPlaying = ref(false)
         @click="isPlaying = true"
         :style="{
         backgroundImage: `url(${thumbnail})`,
+        backgroundPosition: yShift,
         width,
         height
       }"

@@ -40,12 +40,8 @@ padding:       15   |    15  |   5
 <template>
   <div id="smooth-wrapper">
 
-    <!--
-      Header bar of the site
-    -->
-
+    <!-- Header bar of the site -->
     <Header id="header"/>
-    
 
     <div id="smooth-content">
 
@@ -65,6 +61,149 @@ padding:       15   |    15  |   5
               loading="lazy"
               class="w-full max-h-[35vh] object-cover"
           >
+        </section>
+
+        <!-- We are expanding -->
+        <section class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-15 pb-10">
+          <h1 class="text-4xl md:text-7xl font-semibold tracking-wide text-text-strong text-center md:text-left">We are expanding</h1>
+        </section>
+
+        <!-- Fundraising Video -->
+        <section class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-5 pb-5">
+          <YoutubePlayer
+              thumbnail="/2026/fundraising-2027.webp"
+              title="Fundraising 2027"
+              id="GVDLbqikWNU"
+              duration="4:56"
+              width="100%"
+              height="400px"
+              yShift="center 40%"
+          />
+        </section>
+
+        <!-- Fundraising 2027 -->
+        <section class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-0 pb-5">
+
+          <p class="text-base text-text-midd leading-8 text-justify md:text-left pt-5">
+            Our trees are growing big and need to be planted. Thanks to your help and contributions, we were able to purchase farmland (5 hectares) close to our Community Training Centre.
+            To start our plantations in 2027, we need to:
+          </p>
+
+          <ul class="list-disc list-inside text-base text-text-midd leading-6 pl-4 pt-4">
+            <li>Clear the land (CHF 900)</li>
+            <li>Fence the land for security (CHF 1 600)</li>
+            <li>Install a borehole for irrigation (CHF 1 000)</li>
+          </ul>
+
+          <p class="text-base text-text-midd font-bold leading-8 pt-6">
+            Together with your help in 2026, we were able to:
+          </p>
+
+          <ul class="list-disc list-inside text-base text-text-midd leading-6 pl-4 pt-2">
+            <li>Strengthen our partnerships with local schools and churches, providing training materials</li>
+            <li>Donate part of our harvest to people in need</li>
+            <li>Improve and secure our water supply</li>
+            <li>Expand our tree nursery</li>
+            <li>
+              Expand our collaboration with local secondary schools and churches by
+              providing training and the necessary educational materials</li>
+            <li>Continue developing our legal structures in Zambia, including obtaining
+              NGO status to enable us to operate as a farm and purchase land</li>
+          </ul>
+
+          <p class="text-base text-center md:text-left md:text-xl font-bold text-text-strong leading-8 pt-6">
+            Join us in our efforts to build a more generous and sustainable future through the MulengaFarm in Ndola, Zambia!
+          </p>
+        </section>
+
+        <!-- Support section -->
+        <section id="support" class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-10 md:pt-10 scroll-mt-15 pb-5">
+          <h2 class="text-4xl md:text-7xl font-semibold text-center md:text-left pt-0 pb-10">Support Us</h2>
+
+          <div class="flex flex-row max-[1024px]:flex-col gap-5 h-full">
+
+            <!--
+              Twint
+            -->
+            <div class="border border-border-default flex-1 p-5 transition-all duration-300 hover:border-border-hover">
+              <h3 class="mb-4 text-xl font-bold tracking-wider text-black text-center md:text-start">
+                Support us via Twint
+              </h3>
+
+              <!--
+                QR Code
+              -->
+              <div class="flex justify-center md:justify-start">
+                <div class="p-5" >
+                  <img src="/qrcode-twint.webp" alt="Twint QR Code" class="h-31 w-31 object-contain select-none"/>
+                </div>
+              </div>
+            </div>
+
+            <!--
+              Bank Details
+            -->
+            <div class="border border-border-default flex-1 p-5 transition-all duration-300 hover:border-border-hover">
+              <h3 class="mb-4 text-xl font-bold tracking-wider text-black text-center md:text-start">
+                Bank Transfer
+              </h3>
+
+              <div class="flex flex-row">
+
+                <!--
+                  QR Code
+                -->
+                <div class="flex-1 flex items-center max-w-40">
+                  <img src="/qrc-bank.webp" alt="Donation QR Code" class="h-31 w-31 object-contain select-none"/>
+                </div>
+
+                <!--
+                  Details
+                -->
+                <div class="flex-1 -translate-x-5">
+                  <div class="space-y-2 text-sm text-zinc-700">
+                    <p>
+                      <b>IBAN:</b> CH34 0076 9440 8377 7200 1
+                    </p>
+                    <p>
+                      <b>BANK:</b> BLKBCH22
+                    </p>
+                    <p>
+                      <b>Clearing Nr:</b> 769
+                    </p>
+                    <p>
+                      <b>Street:</b> Reinacherstrasse 126
+                    </p>
+                    <p>
+                      <b>City:</b> Basel, CH-4053
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!--
+              Donate Raise Now
+            -->
+            <div class="border border-border-default flex-1 p-5 transition-all duration-300 hover:border-border-hover">
+
+              <div class="flex flex-col justify-between ">
+                <h3 class="mb-4 text-xl font-bold tracking-wider text-black text-center md:text-start">
+                  Support us via RaiseNow
+                </h3>
+
+                <p class="mb-5 text-sm md:text-base text-zinc-700 leading-relaxed text-center md:text-start">
+                  RaiseNow is a digital fundraising platform that helps nonprofits collect donations, manage donor engagement, and process online payments efficiently.
+                </p>
+              </div>
+
+              <div class="mt-auto flex justify-center md:justify-start">
+                <RaiseNowButton />
+              </div>
+
+            </div>
+
+          </div>
         </section>
 
         <!-- Our Mission section -->
@@ -147,45 +286,6 @@ padding:       15   |    15  |   5
               width="100%"
               height="400px"
           />
-        </section>
-
-        <!-- We are expanding -->
-        <section class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-15 pb-5">
-
-          <h1 class="text-4xl md:text-7xl font-semibold tracking-wide text-text-strong text-center md:text-left">
-            We are expanding
-          </h1>
-
-          <p class="text-base text-text-midd leading-8 text-justify md:text-left pt-5">
-            Our trees are growing big and need to be planted. Thanks to your help and contributions, we were able to purchase farmland close to our Community Training Centre.
-            To start our plantations in 2027, we need to:
-          </p>
-
-          <ul class="list-disc list-inside text-base text-text-midd leading-6 pl-4 pt-4">
-            <li>Clear the land (CHF 900)</li>
-            <li>Fence the land for security (CHF 1 600)</li>
-            <li>Install a borehole for irrigation (CHF 1 000)</li>
-          </ul>
-
-          <p class="text-base text-text-midd font-bold leading-8 pt-6">
-            Together with your help in 2026, we were able to:
-          </p>
-
-          <ul class="list-disc list-inside text-base text-text-midd leading-6 pl-4 pt-2">
-            <li>Strengthen our partnerships with local schools and churches, providing training materials</li>
-            <li>Donate part of our harvest to people in need</li>
-            <li>Improve and secure our water supply</li>
-            <li>Expand our tree nursery</li>
-            <li>
-              Expand our collaboration with local secondary schools and churches by
-              providing training and the necessary educational materials</li>
-            <li>Continue developing our legal structures in Zambia, including obtaining
-              NGO status to enable us to operate as a farm and purchase land</li>
-          </ul>
-
-          <p class="text-base font-bold text-text-midd leading-8 pt-6">
-            Join us in our efforts to build a more generous and sustainable future through the MulengaFarm in Ndola, Zambia!
-          </p>
         </section>
 
         <!-- Photos -->
@@ -456,96 +556,6 @@ padding:       15   |    15  |   5
           </div>
         </section>
 
-        <!-- Support section -->
-        <section id="support" class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-10 md:pt-15 scroll-mt-15">
-          <h2 class="text-4xl md:text-7xl font-semibold text-center md:text-left pt-0 pb-10">Support Us</h2>
-
-          <div class="flex flex-row max-[1024px]:flex-col gap-5 h-full">
-
-            <!--
-              Twint
-            -->
-            <div class="border border-border-default flex-1 p-5 transition-all duration-300 hover:border-border-hover">
-              <h3 class="mb-4 text-xl font-bold tracking-wider text-black text-center md:text-start">
-                Support us via Twint
-              </h3>
-
-              <!--
-                QR Code
-              -->
-              <div class="flex justify-center md:justify-start">
-                <div class="p-5" >
-                  <img src="/qrcode-twint.webp" alt="Twint QR Code" class="h-31 w-31 object-contain select-none"/>
-                </div>
-              </div>
-            </div>
-
-            <!--
-              Bank Details
-            -->
-            <div class="border border-border-default flex-1 p-5 transition-all duration-300 hover:border-border-hover">
-              <h3 class="mb-4 text-xl font-bold tracking-wider text-black text-center md:text-start">
-                Bank Transfer
-              </h3>
-
-              <div class="flex flex-row">
-
-                <!--
-                  QR Code
-                -->
-                <div class="flex-1 flex items-center max-w-40">
-                  <img src="/qrc-bank.webp" alt="Donation QR Code" class="h-31 w-31 object-contain select-none"/>
-                </div>
-
-                <!--
-                  Details
-                -->
-                <div class="flex-1 -translate-x-5">
-                  <div class="space-y-2 text-sm text-zinc-700">
-                    <p>
-                      <b>IBAN:</b> CH34 0076 9440 8377 7200 1
-                    </p>
-                    <p>
-                      <b>BANK:</b> BLKBCH22
-                    </p>
-                    <p>
-                      <b>Clearing Nr:</b> 769
-                    </p>
-                    <p>
-                      <b>Street:</b> Reinacherstrasse 126
-                    </p>
-                    <p>
-                      <b>City:</b> Basel, CH-4053
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!--
-              Donate Raise Now
-            -->
-            <div class="border border-border-default flex-1 p-5 transition-all duration-300 hover:border-border-hover">
-
-              <div class="flex flex-col justify-between ">
-                <h3 class="mb-4 text-xl font-bold tracking-wider text-black text-center md:text-start">
-                  Support us via RaiseNow
-                </h3>
-
-                <p class="mb-5 text-sm md:text-base text-zinc-700 leading-relaxed text-center md:text-start">
-                  RaiseNow is a digital fundraising platform that helps nonprofits collect donations, manage donor engagement, and process online payments efficiently.
-                </p>
-              </div>
-
-              <div class="mt-auto flex justify-center md:justify-start">
-                <RaiseNowButton />
-              </div>
-
-            </div>
-
-          </div>
-        </section>
-
         <!-- Meet the Team -->
         <section id="team" class="max-w-content mx-auto pl-5 pr-5 md:pl-15 md:pr-15 pt-10 md:pt-15">
           <h2 class="text-4xl md:text-7xl font-semibold text-center md:text-left pt-0 pb-10">Meet the Team</h2>
@@ -619,7 +629,6 @@ padding:       15   |    15  |   5
           </picture>
         </div>
 
-
         <h2 class="text-4xl md:text-7xl font-semibold text-center pb-5 md:pb-5 pt-7 md:pt-25">
           Stories & Updates
         </h2>
@@ -651,9 +660,32 @@ padding:       15   |    15  |   5
             <li>Preparation for expansion to larger farmland</li>
             <li>Legal procedures for NGO structures in Zambia</li>
           </ul>
+
+          <h2 class="text-lg md:text-2xl text-center md:text-left font-semibold text-text-strong pt-10 md:pt-15 pb-10">
+            What others say about us
+          </h2>
+
+          <div class="flex justify-center">
+            <a
+                href="https://www.rapp.ch/de/stories/auf-mission-eine-vision"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="flex flex-col items-center gap-3"
+            >
+              <img
+                  src="/2026/rapp-logo-black.svg"
+                  alt="Rapp AG Logo"
+                  class="h-12 w-auto"
+              >
+              <p class="text-sm text-center text-text-soft">
+                https://www.rapp.ch/de/stories/auf-mission-eine-vision
+              </p>
+            </a>
+          </div>
+
         </section>
 
-        <div class="max-w-content mx-auto px-5 pt-12 md:max-w-none md:px-0 md:pt-10">
+        <div class="max-w-content mx-auto px-5 pt-10 md:max-w-none md:px-0 md:pt-10 md:translate-y-7">
           <picture>
             <source
                 media="(max-width: 640px)"
